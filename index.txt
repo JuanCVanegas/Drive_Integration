@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Herramienta personal</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6">
+<h1>Herramienta personal</h1>
+<p>Esta es una herramienta de uso personal y privado para guardar archivos en Google Drive. No es un servicio público ni se ofrece a terceros.</p>
+<p><a href="privacy.html">Política de privacidad</a></p>
+</body>
+</html>

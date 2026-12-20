@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Política de privacidad</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6">
+<h1>Política de privacidad</h1>
+<p>Esta herramienta personal usa solo el permiso de Google <code>drive.file</code>: puede crear archivos en el Google Drive de quien la autoriza y acceder únicamente a esos archivos. No accede a ningún otro dato de la cuenta.</p>
+<p>No vende, comparte ni transfiere datos de usuarios de Google a terceros. El uso de la información recibida de las API de Google cumple la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.</p>
+<p>El acceso se puede revocar en cualquier momento en myaccount.google.com/permissions.</p>
+<p><a href="index.html">Inicio</a></p>
+</body>
+</html>
